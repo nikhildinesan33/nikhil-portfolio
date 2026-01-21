@@ -4,7 +4,7 @@ Personal portfolio showcasing my work in AI, Machine Learning, and Engineering
 # Nikhil Dinesan – Portfolio 🚀
 
 🔗 **Live Portfolio:**  
-https://thisisnikhil.lovable.app
+[https://thisisnikhil.lovable.app](https://nikhildinesan-portfolio.lovable.app)
 
 ---
 
